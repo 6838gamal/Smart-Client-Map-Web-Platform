@@ -1,0 +1,52 @@
+
+{
+  "title": "إضافة عميل جديد",
+  "description": "املأ التفاصيل أدناه لإنشاء ملف تعريف عميل جديد.",
+  "form": {
+    "detailsTitle": "تفاصيل إضافية (اختياري)",
+    "detailsDescription": "المعلومات الأساسية عن العميل.",
+    "firstName": "الاسم الأول",
+    "firstNamePlaceholder": "جون",
+    "lastName": "اسم العائلة",
+    "lastNamePlaceholder": "دو",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "john.doe@example.com",
+    "phone": "الهاتف",
+    "phonePlaceholder": "7890-456-(123)",
+    "company": "الشركة",
+    "companyPlaceholder": "شركة أكمي",
+    "addressTitle": "العنوان",
+    "addressDescription": "موقع العميل للتصور على الخريطة.",
+    "street": "عنوان الشارع",
+    "streetPlaceholder": "123 الشارع الرئيسي",
+    "city": "المدينة",
+    "cityPlaceholder": "أنيتاون",
+    "state": "الولاية / المقاطعة",
+    "statePlaceholder": "CA",
+    "zip": "الرمز البريدي",
+    "zipPlaceholder": "12345",
+    "country": "الدولة",
+    "countryPlaceholder": "الولايات المتحدة الأمريكية",
+    "photoTitle": "صورة العميل",
+    "photoDescription": "قم بتحميل صورة للعميل أو العقار.",
+    "photoClick": "انقر للتحميل",
+    "photoDrag": "أو اسحب وأفلت",
+    "cancel": "إلغاء",
+    "save": "حفظ العميل",
+    "save_loading": "جاري الحفظ..."
+  },
+  "auth": {
+    "required": "الاتصال بـ Google Sheets & Drive مطلوب. يرجى المصادقة لتمكين الحفظ.",
+    "button": "المصادقة مع جوجل",
+    "loading": "جاري المصادقة...",
+    "successTitle": "تم منح الإذن",
+    "successDescription": "يمكنك الآن حفظ العملاء في Google Sheets & Drive.",
+    "errorTitle": "تم رفض الإذن",
+    "errorDescription": "فشل في الحصول على الأذونات المطلوبة. يرجى المحاولة مرة أخرى."
+  },
+  "toast": {
+    "title": "تم حفظ العميل"
+  }
+}
+
+    

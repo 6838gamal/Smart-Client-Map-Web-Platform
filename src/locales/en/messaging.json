@@ -1,0 +1,15 @@
+{
+  "title": "Send Broadcast",
+  "description": "Compose and send a message to multiple clients at once.",
+  "composeTitle": "Compose Message",
+  "subject": "Subject",
+  "subjectPlaceholder": "e.g. Q3 Newsletter",
+  "body": "Message Body",
+  "bodyPlaceholder": "Type your message here...",
+  "attachImageTitle": "Attach Image",
+  "attachImageDescription": "Optionally, include an image in your message.",
+  "recipients": "Recipients",
+  "recipientsDescription": "Select the clients who will receive this message.",
+  "selectAll": "Select All",
+  "sendBroadcast": "Send Broadcast"
+}

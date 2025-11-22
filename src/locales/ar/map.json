@@ -1,0 +1,39 @@
+
+{
+  "title": "خريطة العملاء",
+  "description": "تصور مواقع عملائك في جميع أنحاء العالم.",
+  "auth": {
+    "requiredTitle": "الإذن مطلوب",
+    "requiredDescription": "لعرض مواقع العملاء على الخريطة، يرجى منح الإذن للوصول إلى Google Sheets.",
+    "button": "المصادقة مع جوجل"
+  },
+  "loading": "جاري التحميل...",
+  "list": {
+    "title": "قائمة العملاء",
+    "onMap": "{count} عميل على الخريطة",
+    "all": "الكل",
+    "active": "نشط",
+    "lead": "محتمل",
+    "lost": "مفقود",
+    "empty": "لم يتم العثور على عملاء لديهم بيانات موقع لهذا الفلتر."
+  },
+  "unmapped": {
+    "title": "العملاء غير المحددين على الخريطة"
+  },
+  "route": {
+    "placeholder": "ابحث عن مسار إلى عميل...",
+    "empty": "لم يتم العثور على عميل.",
+    "toastTitle": "جاري البحث عن مسار إلى {name}",
+    "toastDescription": "جاري الحصول على موقعك..."
+  },
+  "errors": {
+    "fetch": "فشل في جلب بيانات الخريطة",
+    "fetchDescription": "تعذر استرداد بيانات العميل من Google Sheets.",
+    "authFailed": "فشل المصادقة",
+    "authFailedDescription": "تعذر الحصول على الأذونات لـ Google Sheets.",
+    "locationError": "تعذر الحصول على الموقع",
+    "locationErrorDescription": "يرجى منح أذونات الموقع في إعدادات متصفحك. خطأ: {error}"
+  }
+}
+
+    

@@ -1,0 +1,41 @@
+
+{
+    "title": "Smart Agent",
+    "description": "Chat with an AI assistant to get insights and help with managing your clients.",
+    "inputPlaceholder": "Ask about your clients...",
+    "send": "Send",
+    "empty": {
+        "title": "Start the conversation",
+        "description": "Ask about your clients, or try one of these prompts:"
+    },
+    "suggestions": {
+        "prompt1": "How many clients do I have in total?",
+        "prompt2": "List my active clients.",
+        "prompt3": "Draft a follow-up email for a new lead.",
+        "prompt4": "Give me 3 ideas to re-engage a 'Lost' client."
+    },
+    "auth": {
+        "requiredMessage": "The agent needs permission to access your Google Sheet to answer questions about clients.",
+        "button": "Authenticate with Google",
+        "success": {
+            "title": "Permission Granted",
+            "description": "You can now chat with the agent about your client data."
+        },
+        "denied": {
+            "title": "Permission Denied",
+            "description": "Could not get required permissions."
+        }
+    },
+    "errors": {
+        "notLoggedIn": {
+            "title": "Not Logged In",
+            "description": "You must be logged in to chat."
+        },
+        "authRequired": {
+            "title": "Authentication Required",
+            "description": "Please authenticate with Google to allow the agent to access your client data."
+        },
+        "genericError": "Sorry, I encountered an error. Please try again.",
+        "authFailed": "Authentication failed. Please grant permission and try again."
+    }
+}

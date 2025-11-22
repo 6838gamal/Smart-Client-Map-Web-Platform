@@ -1,0 +1,22 @@
+
+{
+  "title": "Dashboard",
+  "description": "Here's an overview of your client activity.",
+  "clientStatus": "Client Status",
+  "clientAcquisition": "Client Acquisition",
+  "clientAcquisitionDescription": "New clients added in the last 6 months.",
+  "newClients": "New Clients",
+  "recentLeads": "Recent Leads",
+  "recentLeadsDescription": "Your newest potential clients from Google Sheets.",
+  "loadingLeads": "Loading leads...",
+  "noRecentLeads": "No recent leads found in your Google Sheet.",
+  "permission": {
+    "title": "Permission Required",
+    "description": "To display dashboard analytics, we need access to your client data in Google Sheets.",
+    "button": "Authenticate with Google"
+  },
+  "actions": {
+    "email": "Email",
+    "call": "Call"
+  }
+}

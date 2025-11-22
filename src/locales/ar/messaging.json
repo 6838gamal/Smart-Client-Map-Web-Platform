@@ -1,0 +1,15 @@
+{
+  "title": "إرسال رسالة جماعية",
+  "description": "إنشاء وإرسال رسالة إلى عدة عملاء في وقت واحد.",
+  "composeTitle": "إنشاء رسالة",
+  "subject": "الموضوع",
+  "subjectPlaceholder": "مثال: النشرة الإخبارية للربع الثالث",
+  "body": "نص الرسالة",
+  "bodyPlaceholder": "اكتب رسالتك هنا...",
+  "attachImageTitle": "إرفاق صورة",
+  "attachImageDescription": "اختياريًا، قم بتضمين صورة في رسالتك.",
+  "recipients": "المستلمون",
+  "recipientsDescription": "حدد العملاء الذين سيتلقون هذه الرسالة.",
+  "selectAll": "تحديد الكل",
+  "sendBroadcast": "إرسال رسالة جماعية"
+}

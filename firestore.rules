@@ -1,0 +1,44 @@
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Allow users to read their own profile
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // --- Client Rules ---
+
+    // Who can list client documents?
+    // Any authenticated user, but only if they are querying for their own documents.
+    match /clients/{clientId} {
+       allow list: if request.auth != null && request.query.resource.data.userId == request.auth.uid;
+    }
+
+    // Who can read a client document?
+    // Any authenticated user who is the owner of the document.
+    match /clients/{clientId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Who can create a client document?
+    // Any authenticated user, as long as they set themselves as the owner.
+    match /clients/{clientId} {
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+    }
+
+    // Who can update a client document?
+    // Any authenticated user who is the owner of the document.
+    match /clients/{clientId} {
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Who can delete a client document?
+    // Any authenticated user who is the owner of the document.
+    match /clients/{clientId} {
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+  }
+}

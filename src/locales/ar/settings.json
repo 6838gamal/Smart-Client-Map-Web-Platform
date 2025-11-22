@@ -1,0 +1,21 @@
+
+{
+  "title": "الإعدادات",
+  "description": "تكوين تفضيلات التطبيق وإعدادات الحساب.",
+  "notifications": {
+    "title": "الإشعارات",
+    "description": "إدارة كيفية تلقي الإشعارات.",
+    "email": "إشعارات البريد الإلكتروني",
+    "emailDescription": "تلقي الإشعارات عبر البريد الإلكتروني.",
+    "push": "إشعارات الدفع",
+    "pushDescription": "تلقي إشعارات الدفع على أجهزتك."
+  },
+  "account": {
+    "title": "الحساب",
+    "description": "إدارة إعدادات حسابك.",
+    "changePassword": "تغيير كلمة المرور",
+    "deleteAccountTitle": "حذف الحساب",
+    "deleteAccountDescription": "حذف حسابك وجميع البيانات المرتبطة به بشكل دائم. لا يمكن التراجع عن هذا الإجراء.",
+    "deleteAccountButton": "حذف حسابي"
+  }
+}

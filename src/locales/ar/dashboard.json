@@ -1,0 +1,22 @@
+
+{
+  "title": "لوحة التحكم",
+  "description": "نظرة عامة على نشاط عملائك.",
+  "clientStatus": "حالة العملاء",
+  "clientAcquisition": "اكتساب العملاء",
+  "clientAcquisitionDescription": "العملاء الجدد المضافون في آخر 6 أشهر.",
+  "newClients": "عملاء جدد",
+  "recentLeads": "العملاء المحتملون الجدد",
+  "recentLeadsDescription": "أحدث العملاء المحتملين من Google Sheets.",
+  "loadingLeads": "جاري تحميل العملاء المحتملين...",
+  "noRecentLeads": "لم يتم العثور على عملاء محتملين جدد في Google Sheet.",
+  "permission": {
+    "title": "الإذن مطلوب",
+    "description": "لعرض تحليلات لوحة التحكم، نحتاج إلى الوصول إلى بيانات العميل في Google Sheets.",
+    "button": "المصادقة مع جوجل"
+  },
+  "actions": {
+    "email": "بريد إلكتروني",
+    "call": "اتصال"
+  }
+}

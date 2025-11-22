@@ -1,0 +1,42 @@
+{
+  "title": "Client Analysis",
+  "description": "Deep dive into your client data from Google Sheets.",
+  "permission": {
+    "title": "Permission Required",
+    "description": "To display analytics, we need access to your client data in Google Sheets.",
+    "button": "Authenticate with Google"
+  },
+  "loading": "Loading analysis data...",
+  "overview": {
+    "title": "Client Status Overview",
+    "description": "Live distribution from your sheet."
+  },
+  "noData": "No client data to display.",
+  "active": {
+    "title": "Active Clients",
+    "count": "Active Clients ({count})",
+    "description": "Your current paying or engaged clients."
+  },
+  "leads": {
+    "title": "New Leads",
+    "count": "New Leads ({count})",
+    "description": "Potential clients that need nurturing."
+  },
+  "lost": {
+    "title": "Lost Clients",
+    "count": "Lost Clients ({count})",
+    "description": "Clients marked as 'Lost' that may require follow-up or analysis."
+  },
+  "table": {
+    "client": "Client",
+    "email": "Email",
+    "added": "Added",
+    "noClients": "No '{status}' clients to display."
+  },
+  "errors": {
+    "fetch": {
+      "title": "Failed to fetch analysis data",
+      "description": "Could not retrieve client data from Google Sheets."
+    }
+  }
+}

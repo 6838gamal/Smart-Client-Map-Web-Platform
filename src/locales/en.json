@@ -1,0 +1,197 @@
+
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "clients": "Clients",
+    "addClient": "Add Client",
+    "mapView": "Map View",
+    "messaging": "Broadcast",
+    "clientAnalysis": "Client Analysis",
+    "marketAnalysis": "Market Analysis",
+    "smartAgent": "Smart Agent",
+    "agentTraining": "Agent Training",
+    "contactDeveloper": "Contact Developer",
+    "myAccount": "My Account",
+    "profile": "Profile",
+    "settings": "Settings",
+    "support": "Support",
+    "logout": "Log out"
+  },
+  "clients": {
+    "title": "Clients",
+    "description": "Manage your clients and view their details.",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "addClient": "Add Client",
+    "filterBy": "Filter by",
+    "searchPlaceholder": "Search clients...",
+    "status": {
+      "title": "Status",
+      "active": "Active",
+      "lead": "Lead",
+      "lost": "Lost"
+    },
+    "table": {
+      "avatar": "Avatar",
+      "name": "Name",
+      "status": "Status",
+      "company": "Company",
+      "email": "Email",
+      "actions": "Actions"
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "footer": "Showing <strong>{count}</strong> clients.",
+    "filter": {
+      "title": "Filter by Status",
+      "all": "All"
+    },
+    "view": {
+      "title": "View",
+      "toggleColumns": "Toggle Columns"
+    },
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company",
+      "status": "Status",
+      "street": "Street",
+      "city": "City",
+      "state": "State",
+      "zip": "ZIP Code",
+      "country": "Country",
+      "createdAt": "Created At"
+    },
+    "deleteDialog": {
+      "title": "Are you sure?",
+      "description": "This action cannot be undone. This will permanently delete the client \"{name}\" from your Google Sheet.",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "toasts": {
+      "fetchError": {
+        "title": "Failed to fetch clients",
+        "description": "Could not retrieve client data from Google Sheets."
+      },
+      "deleteSuccess": {
+        "title": "Client deleted",
+        "description": "{name} has been deleted from Google Sheets."
+      },
+      "deleteError": {
+        "title": "Error Deleting Client",
+        "description": "Failed to delete client from Google Sheets."
+      },
+      "exportError": {
+        "title": "No Data to Export",
+        "description": "There are no clients to export in the current view."
+      },
+      "exportSuccess": {
+        "title": "Export Started",
+        "description": "Your client data is being downloaded as a CSV file."
+      }
+    },
+    "auth": {
+      "title": "Permission Required",
+      "description": "To view and manage clients, please grant the application permission to access your Google Sheets.",
+      "button": "Grant Permission"
+    },
+    "empty": {
+      "all": {
+        "title": "No clients yet",
+        "description": "Get started by adding your first client or importing data."
+      },
+      "filtered": {
+        "title": "No clients match the current filter",
+        "description": "Try adjusting your filters to see more results."
+      }
+    }
+  },
+  "importClient": {
+    "title": "Import Clients",
+    "descriptionUpload": "Upload a CSV file to import multiple clients at once.",
+    "descriptionMapping": "Map the columns from your CSV file to the client fields.",
+    "fileInputLabel": "CSV File",
+    "next": "Next",
+    "cancel": "Cancel",
+    "importButton": "Import",
+    "mappingInstruction": "Match your file columns to the destination fields.",
+    "mappingSelectPlaceholder": "Select a field...",
+    "importingMessage": "Importing clients...",
+    "clientFields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company",
+      "address_street": "Street Address",
+      "address_city": "City",
+      "address_state": "State",
+      "address_zip": "ZIP Code",
+      "address_country": "Country"
+    },
+    "toast": {
+      "successTitle": "Import Successful",
+      "successDescription": "Successfully imported {count} new clients."
+    },
+    "errors": {
+      "invalidFileTypeTitle": "Invalid File Type",
+      "invalidFileTypeDescription": "Please upload a valid CSV file."
+    }
+  },
+  "upgrade": {
+    "title": "Upgrade to Pro",
+    "description": "Unlock all features and get unlimited access to our support team.",
+    "button": "Upgrade",
+    "toast": {
+      "title": "Coming Soon!",
+      "description": "This feature is currently under development."
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "description": "Manage your personal information and preferences.",
+    "cardTitle": "Profile Information",
+    "cardDescription": "Update your name and profile picture.",
+    "changeAvatar": "Change Avatar",
+    "form": {
+      "name": "Display Name",
+      "email": "Email Address"
+    },
+    "saveChanges": "Save Changes"
+  },
+  "support": {
+    "title": "Support Center",
+    "description": "Find help and get in touch with us.",
+    "faqTitle": "Frequently Asked Questions",
+    "contactTitle": "Need More Help?",
+    "contactDescription": "Can't find the answer you're looking for? Contact our support team.",
+    "contactButton": "Contact Support",
+    "trainingTitle": "Training Resources",
+    "trainingDescription": "Brush up on your skills with our training modules.",
+    "trainingButton": "Go to Training",
+    "faqs": {
+      "q1": "How do I add a new client?",
+      "a1": "You can add a new client by navigating to the 'Clients' page and clicking the 'Add Client' button, or by going directly to the 'Add Client' page from the sidebar.",
+      "q2": "How does the sentiment analysis work?",
+      "a2": "The sentiment analysis tool uses a powerful AI model to analyze the text you provide. It identifies the emotional tone of the communication and provides a score and a summary of its reasoning.",
+      "q3": "Can I import clients in bulk?",
+      "a3": "Yes, you can. On the 'Clients' page, click the 'Import' button to upload a CSV file with your client data. You will be prompted to map your file's columns to the corresponding fields in the application.",
+      "q4": "How do I change my password?",
+      "a4": "You can change your password from the 'Settings' page under the 'Account' section."
+    }
+  },
+  "editClient": {
+    "title": "Edit Client",
+    "description": "Update the details for this client.",
+    "save": "Update Client",
+    "auth": {
+      "required": "Connection to Google Sheets & Drive is required. Please authenticate to enable saving."
+    }
+  }
+}
+
+    

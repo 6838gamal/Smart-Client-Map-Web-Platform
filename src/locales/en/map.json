@@ -1,0 +1,39 @@
+
+{
+  "title": "Client Map",
+  "description": "Visualize your clients' locations across the globe.",
+  "auth": {
+    "requiredTitle": "Permission Required",
+    "requiredDescription": "To display client locations on the map, please grant access to Google Sheets.",
+    "button": "Authenticate with Google"
+  },
+  "loading": "Loading...",
+  "list": {
+    "title": "Client List",
+    "onMap": "{count} clients on map",
+    "all": "All",
+    "active": "Active",
+    "lead": "Lead",
+    "lost": "Lost",
+    "empty": "No clients with location data found for this filter."
+  },
+  "unmapped": {
+    "title": "Unmapped Clients"
+  },
+  "route": {
+    "placeholder": "Find route to a client...",
+    "empty": "No client found.",
+    "toastTitle": "Finding route to {name}",
+    "toastDescription": "Getting your location..."
+  },
+  "errors": {
+    "fetch": "Failed to fetch map data",
+    "fetchDescription": "Could not retrieve client data from Google Sheets.",
+    "authFailed": "Authentication Failed",
+    "authFailedDescription": "Could not get permissions for Google Sheets.",
+    "locationError": "Could not get location",
+    "locationErrorDescription": "Please grant location permissions in your browser settings. Error: {error}"
+  }
+}
+
+    

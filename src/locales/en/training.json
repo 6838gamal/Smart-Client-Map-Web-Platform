@@ -1,0 +1,33 @@
+{
+  "title": "Agent Training",
+  "description": "Enhance your agent's knowledge by providing new training data.",
+  "tabs": {
+    "train": "Train Agent",
+    "view": "View Training Data"
+  },
+  "upload": {
+    "title": "Upload Training Data",
+    "description": "Upload files like TXT, CSV, or JSON to provide the agent with new knowledge.",
+    "dropzone": {
+      "click": "Click to upload",
+      "drag": "or drag and drop",
+      "fileTypes": "TXT, CSV, JSON, XLSX, etc."
+    }
+  },
+  "buttons": {
+    "reject": "Reject",
+    "approve": "Approve & Train"
+  },
+  "toast": {
+    "addSuccess": {
+      "title": "Training Data Added",
+      "description": "\"{fileName}\" has been added to the agent's knowledge base."
+    }
+  },
+  "errors": {
+    "readError": {
+      "title": "File Read Error",
+      "description": "Could not read the selected file."
+    }
+  }
+}

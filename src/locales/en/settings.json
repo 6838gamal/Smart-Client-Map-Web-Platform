@@ -1,0 +1,21 @@
+
+{
+  "title": "Settings",
+  "description": "Configure your application preferences and account settings.",
+  "notifications": {
+    "title": "Notifications",
+    "description": "Manage how you receive notifications.",
+    "email": "Email Notifications",
+    "emailDescription": "Receive notifications via email.",
+    "push": "Push Notifications",
+    "pushDescription": "Receive push notifications on your devices."
+  },
+  "account": {
+    "title": "Account",
+    "description": "Manage your account settings.",
+    "changePassword": "Change Password",
+    "deleteAccountTitle": "Delete Account",
+    "deleteAccountDescription": "Permanently delete your account and all associated data. This action cannot be undone.",
+    "deleteAccountButton": "Delete My Account"
+  }
+}

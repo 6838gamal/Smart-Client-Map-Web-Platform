@@ -1,0 +1,52 @@
+
+{
+  "title": "Add New Client",
+  "description": "Fill in the details below to create a new client profile.",
+  "form": {
+    "detailsTitle": "Additional Details (Optional)",
+    "detailsDescription": "Basic information about the client.",
+    "firstName": "First Name",
+    "firstNamePlaceholder": "John",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Doe",
+    "email": "Email",
+    "emailPlaceholder": "john.doe@example.com",
+    "phone": "Phone",
+    "phonePlaceholder": "(123) 456-7890",
+    "company": "Company",
+    "companyPlaceholder": "Acme Inc.",
+    "addressTitle": "Address",
+    "addressDescription": "Client's location for map visualization.",
+    "street": "Street Address",
+    "streetPlaceholder": "123 Main St",
+    "city": "City",
+    "cityPlaceholder": "Anytown",
+    "state": "State / Province",
+    "statePlaceholder": "CA",
+    "zip": "ZIP / Postal Code",
+    "zipPlaceholder": "12345",
+    "country": "Country",
+    "countryPlaceholder": "USA",
+    "photoTitle": "Client Photo",
+    "photoDescription": "Upload a photo of the client or property.",
+    "photoClick": "Click to upload",
+    "photoDrag": "or drag and drop",
+    "cancel": "Cancel",
+    "save": "Save Client",
+    "save_loading": "Saving..."
+  },
+  "auth": {
+    "required": "Connection to Google Sheets & Drive is required. Please authenticate to enable saving.",
+    "button": "Authenticate with Google",
+    "loading": "Authenticating...",
+    "successTitle": "Permission Granted",
+    "successDescription": "You can now save clients to Google Sheets & Drive.",
+    "errorTitle": "Permission Denied",
+    "errorDescription": "Failed to get the required permissions. Please try again."
+  },
+  "toast": {
+    "title": "Client Saved"
+  }
+}
+
+    
