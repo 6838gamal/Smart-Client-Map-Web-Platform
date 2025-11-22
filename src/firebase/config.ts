@@ -9,5 +9,5 @@ export const firebaseConfig = {
   messagingSenderId: "380042354746",
   appId: "1:380042354746:web:92b7db94589a826b529503",
   measurementId: "G-H11M4HGB27",
-  googleClientId: "380042354746-n0q9pk4fanliccg8gb0f3r1cicf3b709.apps.googleusercontent.com",
+  googleClientId: process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID,
 };
